@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Version:** 1.0  
+**Version:** 1.1  
 **Effective Date:** December 2, 2026  
 **Last Updated:** December 2, 2026
 
@@ -79,21 +79,25 @@ People who send tips agree to:
 
 All payments are processed through **Stripe**, a third-party payment processor. By using Tipwave, you agree to Stripe's terms and policies.
 
-### 4.2 Fees
+### 4.2 Fees on tips
 
-Tipwave's fee depends on your account type. It is taken from each tip before the money is paid out to you.
+Tipwave's fee on tips depends on your account type. It is taken from each tip before the money is paid out to you.
 
 - **Performers:** a flat 10% of each tip. This covers Tipwave's platform fee and the card processing fee, so you keep the other 90%.
-- **Service pros and businesses or teams:** no Tipwave platform fee. You pay the actual card processing fee for each tip. When a tip is charged we hold back an estimate of up to 3%; once the actual processing fee is known, any difference is returned to you.
-- **Never more than 10%.** For every account type, Tipwave's fee and the card processing fee together are never more than 10% of a tip.
+- **Service pros and businesses or teams:** no Tipwave platform fee on tips. You pay the actual card processing fee for each tip. When a tip is charged we hold back an estimate of up to 3%; once the actual processing fee is known, any difference is returned to you.
+- **Never more than 10% of a tip.** For every account type, the fees taken from a tip (Tipwave's fee and the card processing fee together) are never more than 10% of that tip.
 
-Your current fee is shown in your Tipwave portal. We may change our fees by giving you notice under Section 13, and a change applies only to tips made after it takes effect.
+### 4.3 Subscription fee for service pros and businesses
 
-### 4.3 Payouts
+Service pros and businesses or teams will pay Tipwave a subscription fee. The amount, how often it is billed, and the date it starts have not been set yet. Before you are charged any subscription fee, we will tell you the amount and the date it starts, as described in Section 13. The subscription fee is separate from the fees taken from tips in Section 4.2. If you do not want to pay it, you may close your account at any time under Section 10.
+
+Your current fees are shown in your Tipwave portal. We may change our fees by giving you notice under Section 13, and a change applies only to tips made, and subscription periods that begin, after it takes effect.
+
+### 4.4 Payouts
 
 You receive payouts directly to your connected Stripe account. Payout timing depends on Stripe's policies and your bank's processing times.
 
-### 4.4 Disputes and refunds
+### 4.5 Disputes and refunds
 
 Tips are generally non-refundable. However, we will review disputes case by case for:
 - Accidental duplicate tips
