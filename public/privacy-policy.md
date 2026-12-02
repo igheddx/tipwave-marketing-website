@@ -42,7 +42,11 @@ When you use Tipwave's hardware device and platform, we automatically collect ce
 - **Location data:** We may collect approximate location to improve service delivery and provide localized features
 - **Cookies and analytics:** We use cookies and similar technologies to remember preferences, analyze usage patterns, and improve our service
 
-### 1.4 Communications
+### 1.4 If you tip someone
+
+People who send a tip through a Tipwave tipping page do not need an account. What we collect from them is described in our [Tipper Privacy Notice](/tipper-privacy.html).
+
+### 1.5 Communications
 
 If you contact us for support or feedback, we may collect the content of your messages and any additional information you choose to provide.
 
