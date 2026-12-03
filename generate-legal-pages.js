@@ -84,6 +84,8 @@ const template = (title, content) => `<!DOCTYPE html>
             <a href="/privacy-policy.html">Privacy policy</a>
             <a href="/acceptable-use-policy.html">Acceptable use</a>
             <a href="/refund-policy.html">Refund policy</a>
+            <a href="/tipper-terms.html">Tipper terms</a>
+            <a href="/tipper-privacy.html">Tipper privacy</a>
         </p>
         <p>&copy; 2026 Tipwave. All rights reserved.</p>
     </footer>
@@ -94,7 +96,9 @@ const files = [
     { md: 'terms-of-service.md', html: 'terms-of-service.html', title: 'Terms of Service' },
     { md: 'privacy-policy.md', html: 'privacy-policy.html', title: 'Privacy Policy' },
     { md: 'acceptable-use-policy.md', html: 'acceptable-use-policy.html', title: 'Acceptable Use Policy' },
-    { md: 'refund-policy.md', html: 'refund-policy.html', title: 'Refund Policy' }
+    { md: 'refund-policy.md', html: 'refund-policy.html', title: 'Refund Policy' },
+    { md: 'tipper-terms.md', html: 'tipper-terms.html', title: 'Tipper Terms' },
+    { md: 'tipper-privacy.md', html: 'tipper-privacy.html', title: 'Tipper Privacy Notice' }
 ];
 
 const publicDir = path.join(__dirname, 'public');

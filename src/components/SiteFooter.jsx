@@ -43,6 +43,8 @@ export default function SiteFooter({ appUrl, onApply }) {
               <li><a href="/privacy-policy.html" className="transition-colors hover:text-white">Privacy policy</a></li>
               <li><a href="/acceptable-use-policy.html" className="transition-colors hover:text-white">Acceptable use</a></li>
               <li><a href="/refund-policy.html" className="transition-colors hover:text-white">Refund policy</a></li>
+              <li><a href="/tipper-terms.html" className="transition-colors hover:text-white">Tipper terms</a></li>
+              <li><a href="/tipper-privacy.html" className="transition-colors hover:text-white">Tipper privacy</a></li>
             </ul>
           </div>
         </div>
